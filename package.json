@@ -1,0 +1,14 @@
+{
+  "name": "md-linkcheck",
+  "version": "1.0.0",
+  "description": "Find broken local Markdown links without fetching URLs or installing dependencies.",
+  "type": "module",
+  "bin": { "md-linkcheck": "bin/md-linkcheck.js" },
+  "exports": "./src/check.js",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test", "check": "node bin/md-linkcheck.js ." },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/hdhw/md-linkcheck.git" },
+  "keywords": ["markdown", "links", "documentation", "cli", "offline"],
+  "files": ["bin", "src", "README.md", "LICENSE"]
+}
